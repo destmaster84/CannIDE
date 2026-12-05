@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#232A45"/>
+      <stop offset="1" stop-color="#0D1018"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="70" y1="90" x2="440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C4DFF"/>
+      <stop offset="0.55" stop-color="#448AFF"/>
+      <stop offset="1" stop-color="#18FFFF"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#gloss)"/>
+  <rect x="25.500" y="25.500" width="461" height="461" rx="106.500" fill="none" stroke="#fff" stroke-opacity="0.08" stroke-width="3"/>
+  <!-- anello a "C": traccia di circuito che termina in due pad -->
+  <path d="M343.700 156.400 A136 136 0 1 0 343.700 355.600" fill="none" stroke="url(#ring)" stroke-width="58" stroke-linecap="butt"/>
+  <g>
+    <circle cx="343.700" cy="156.400" r="38" fill="url(#ring)"/>
+    <circle cx="343.700" cy="156.400" r="14" fill="#10131C"/>
+    <circle cx="343.700" cy="355.600" r="38" fill="url(#ring)"/>
+    <circle cx="343.700" cy="355.600" r="14" fill="#10131C"/>
+  </g>
+  <!-- prompt -->
+  <path d="M206 206 L262 256 L206 306" fill="none" stroke="#EEF1FA" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="284" y="292" width="54" height="26" rx="8" fill="#FFC400"/>
+</svg>

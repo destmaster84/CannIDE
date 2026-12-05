@@ -1,0 +1,3 @@
+config SUBFEAT
+	bool "Sub feature"
+	depends on !LED

@@ -1,0 +1,17 @@
+==================
+WARNING: ThreadSanitizer: data race (pid=143)
+  Read of size 4 at 0x55788b5cf014 by main thread:
+    #0 main /tmp/an/race.c:4 (race+0x12f9) (BuildId: 47fe1e32626c0cc99967ea6741188e1f22812a1b)
+
+  Previous write of size 4 at 0x55788b5cf014 by thread T1:
+    #0 w /tmp/an/race.c:3 (race+0x128c) (BuildId: 47fe1e32626c0cc99967ea6741188e1f22812a1b)
+
+  Location is global 'g' of size 4 at 0x55788b5cf014 (race+0x4014)
+
+  Thread T1 (tid=145, finished) created by main thread at:
+    #0 pthread_create ../../../../src/libsanitizer/tsan/tsan_interceptors_posix.cpp:1022 (libtsan.so.2+0x5ac1a) (BuildId: 2a13a7710e361d06f7babbea53065ca2be93f738)
+    #1 main /tmp/an/race.c:4 (race+0x12ea) (BuildId: 47fe1e32626c0cc99967ea6741188e1f22812a1b)
+
+SUMMARY: ThreadSanitizer: data race /tmp/an/race.c:4 in main
+==================
+ThreadSanitizer: reported 1 warnings

@@ -1,0 +1,16 @@
+/dts-v1/;
+
+/* esempio per l'editor device tree di CannIDE */
+/ {
+	amba_pl: amba_pl {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		compatible = "simple-bus"; // bus PL
+		ranges;
+
+		axi_gpio_0: axi_gpio_0@a0000000 {
+			compatible = "xlnx,xps-gpio-1.00.a";
+			reg = <0x0 0xa0000000 0x0 0x10000>;
+		};
+	};
+};

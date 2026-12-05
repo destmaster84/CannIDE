@@ -1,0 +1,7 @@
+CannIDE
+Copyright 2026 The CannIDE contributors
+
+Licensed under the Apache License, Version 2.0.
+
+Binary distributions bundle LLVM/clang 20 (Apache License 2.0 with LLVM Exceptions),
+see resources/llvm/NOTICE.txt. Electron and other npm dependencies keep their own licenses.

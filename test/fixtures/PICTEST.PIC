@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<edc:PIC xmlns:edc="http://crownking/edc">
+<edc:ConfigFuseSector edc:beginaddr="0x8007">
+<edc:DCRDef edc:cname="CONFIG1" edc:desc="Configuration Word 1" edc:_addr="0x8007" edc:default="0x3FFF" edc:nzwidth="14">
+<edc:DCRMode edc:id="DS.0">
+<edc:DCRFieldDef edc:cname="FOSC" edc:desc="Oscillator Selection" edc:mask="0x7" edc:nzwidth="3">
+<edc:DCRFieldSemantic edc:cname="LP" edc:desc="LP Oscillator" edc:when="0x0"/>
+<edc:DCRFieldSemantic edc:cname="INTOSC" edc:desc="INTOSC oscillator" edc:when="0x4"/>
+<edc:DCRFieldSemantic edc:cname="ECH" edc:desc="External clock high" edc:when="0x7"/>
+</edc:DCRFieldDef>
+<edc:DCRFieldDef edc:cname="WDTE" edc:desc="Watchdog Timer" edc:mask="0x18" edc:nzwidth="2">
+<edc:DCRFieldSemantic edc:cname="OFF" edc:desc="WDT disabled" edc:when="&quot;WDTE&quot; == 0x0"/>
+<edc:DCRFieldSemantic edc:cname="ON" edc:desc="WDT enabled" edc:when="&quot;WDTE&quot; == 0x3"/>
+</edc:DCRFieldDef>
+<edc:DCRFieldDef edc:cname="HIDDENF" edc:mask="0x20" edc:ishidden="true">
+<edc:DCRFieldSemantic edc:cname="A" edc:when="0x0"/>
+</edc:DCRFieldDef>
+</edc:DCRMode>
+</edc:DCRDef>
+</edc:ConfigFuseSector>
+</edc:PIC>

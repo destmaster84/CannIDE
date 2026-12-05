@@ -1,0 +1,137 @@
+{
+  "name": "cannide",
+  "productName": "CannIDE",
+  "version": "1.0.0",
+  "description": "IDE per sviluppo embedded: C/C++ (clangd), XSA Xilinx, device tree, Kconfig, toolchain da script",
+  "main": "main.js",
+  "author": {
+    "name": "CannIDE"
+  },
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "bundle": "node scripts/bundle.js",
+    "start": "npm run bundle && electron .",
+    "test": "node --test test/*.test.js",
+    "dist:win": "node scripts/fetch-llvm.js --platform win32 && npm run bundle && electron-builder --win nsis portable --x64 --publish never",
+    "dist:portable": "node scripts/fetch-llvm.js --platform win32 && npm run bundle && electron-builder --win portable --x64 --publish never",
+    "dist:linux": "node scripts/fetch-llvm.js --platform linux && npm run bundle && electron-builder --linux AppImage deb tar.gz --x64 --publish never",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "check:i18n": "node scripts/check-i18n.js",
+    "hwcheck": "node scripts/hwcheck.js",
+    "fetch-llvm": "node scripts/fetch-llvm.js",
+    "dist:win:nollvm": "npm run bundle && electron-builder --win nsis portable --x64 --publish never -c.extraResources=[]",
+    "dist:linux:nollvm": "npm run bundle && electron-builder --linux AppImage deb tar.gz --x64 --publish never -c.extraResources=[]"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.0.0",
+    "fflate": "^0.8.2",
+    "iconv-lite": "^0.6.3"
+  },
+  "devDependencies": {
+    "@codemirror/autocomplete": "^6.0.0",
+    "@codemirror/commands": "^6.0.0",
+    "@codemirror/lang-cpp": "^6.0.0",
+    "@codemirror/lang-css": "^6.0.0",
+    "@codemirror/lang-html": "^6.0.0",
+    "@codemirror/lang-javascript": "^6.0.0",
+    "@codemirror/lang-json": "^6.0.0",
+    "@codemirror/lang-markdown": "^6.0.0",
+    "@codemirror/lang-python": "^6.0.0",
+    "@codemirror/lang-xml": "^6.0.0",
+    "@codemirror/lang-yaml": "^6.0.0",
+    "@codemirror/language": "^6.0.0",
+    "@codemirror/legacy-modes": "^6.0.0",
+    "@codemirror/lint": "^6.0.0",
+    "@codemirror/search": "^6.0.0",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/theme-one-dark": "^6.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@lezer/highlight": "^1.0.0",
+    "@replit/codemirror-minimap": "^0.5.2",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "build": {
+    "appId": "com.cannide.studio",
+    "productName": "CannIDE",
+    "artifactName": "CannIDE-${version}-${os}-${arch}.${ext}",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**",
+      "dist/renderer.js",
+      "src/renderer/index.html",
+      "src/renderer/styles.css",
+      "src/renderer/logo.svg",
+      "src/renderer/splash.html",
+      "src/renderer/splash.js",
+      "package.json",
+      "build/icon.png",
+      "build/icon.ico"
+    ],
+    "asar": true,
+    "compression": "maximum",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CannIDE",
+      "language": "1040"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb",
+        "tar.gz"
+      ],
+      "category": "Development",
+      "maintainer": "CannIDE <noreply@cannide.dev>",
+      "synopsis": "IDE per sviluppo embedded",
+      "description": "IDE per sviluppo embedded: C/C++ con clangd, XSA Xilinx, device tree, Kconfig, toolchain da script"
+    },
+    "publish": null,
+    "portable": {
+      "artifactName": "CannIDE-${version}-portable-${arch}.${ext}",
+      "requestExecutionLevel": "user"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableCookieEncryption": true,
+      "onlyLoadAppFromAsar": true
+    },
+    "extraResources": [
+      {
+        "from": "vendor/llvm",
+        "to": "llvm"
+      }
+    ]
+  },
+  "homepage": "https://github.com/cannide/cannide"
+}

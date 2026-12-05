@@ -1,0 +1,49 @@
+mainmenu "Test config"
+
+config MODULES
+	bool "Enable modules"
+	default y
+
+menu "Drivers"
+
+config GPIO
+	bool "GPIO support"
+	help
+	  Abilita il supporto GPIO.
+	  Seconda riga.
+
+config GPIO_XLNX
+	tristate "Xilinx GPIO"
+	depends on GPIO
+	default y
+
+config LED
+	bool "LED class"
+	select GPIO
+
+config BUFSZ
+	int "Buffer size"
+	default 128
+	range 16 4096
+
+config NAME
+	string "Device name"
+	default "cannide"
+
+if GPIO
+config GPIO_DEBUG
+	bool "GPIO debug"
+endif
+
+choice
+	prompt "Scheduler"
+	default SCHED_A
+config SCHED_A
+	bool "A"
+config SCHED_B
+	bool "B"
+endchoice
+
+endmenu
+
+source "sub/Kconfig"

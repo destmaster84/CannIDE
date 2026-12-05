@@ -1,0 +1,278 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc CMakeFiles/app.elf.dir/src/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/app.elf.dir/src/main.c.obj
+ .text          0x00000000        0x0 CMakeFiles/app.elf.dir/src/main.c.obj
+ .data          0x00000000        0x0 CMakeFiles/app.elf.dir/src/main.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/app.elf.dir/src/main.c.obj
+ .group         0x00000000        0xc CMakeFiles/app.elf.dir/src/startup.c.obj
+ .group         0x00000000        0xc CMakeFiles/app.elf.dir/src/startup.c.obj
+ .text          0x00000000        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+ .data          0x00000000        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+ .bss.__dso_handle
+                0x00000000        0x4 CMakeFiles/app.elf.dir/src/startup.c.obj
+ .debug_macro   0x00000000      0xac6 CMakeFiles/app.elf.dir/src/startup.c.obj
+ .debug_macro   0x00000000      0x34e CMakeFiles/app.elf.dir/src/startup.c.obj
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00080000         xr
+RAM              0x20000000         0x00020000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/app.elf.dir/src/main.c.obj
+LOAD CMakeFiles/app.elf.dir/src/startup.c.obj
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7e-m+fp/hard/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libnosys.a
+END GROUP
+                0x20020000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000      0x1c4
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x1c4 CMakeFiles/app.elf.dir/src/startup.c.obj
+                0x08000000                vectors
+
+.text           0x080001c4       0xe8
+ *(.text*)
+ .text.main     0x080001c4       0x4c CMakeFiles/app.elf.dir/src/main.c.obj
+                0x080001c4                main
+ .text.Default_Handler
+                0x08000210        0x2 CMakeFiles/app.elf.dir/src/startup.c.obj
+                0x08000210                RTC_Alarm_IRQHandler
+                0x08000210                EXTI2_IRQHandler
+                0x08000210                TIM8_CC_IRQHandler
+                0x08000210                DebugMon_Handler
+                0x08000210                FMPI2C1_EV_IRQHandler
+                0x08000210                SPI4_IRQHandler
+                0x08000210                TIM1_CC_IRQHandler
+                0x08000210                DMA2_Stream5_IRQHandler
+                0x08000210                HardFault_Handler
+                0x08000210                DMA1_Stream5_IRQHandler
+                0x08000210                SysTick_Handler
+                0x08000210                PVD_IRQHandler
+                0x08000210                SDIO_IRQHandler
+                0x08000210                TAMP_STAMP_IRQHandler
+                0x08000210                PendSV_Handler
+                0x08000210                NMI_Handler
+                0x08000210                CAN2_RX1_IRQHandler
+                0x08000210                EXTI3_IRQHandler
+                0x08000210                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08000210                TIM1_UP_TIM10_IRQHandler
+                0x08000210                TIM8_UP_TIM13_IRQHandler
+                0x08000210                I2C3_ER_IRQHandler
+                0x08000210                EXTI0_IRQHandler
+                0x08000210                I2C2_EV_IRQHandler
+                0x08000210                DMA1_Stream2_IRQHandler
+                0x08000210                CAN1_RX0_IRQHandler
+                0x08000210                FPU_IRQHandler
+                0x08000210                OTG_HS_WKUP_IRQHandler
+                0x08000210                UsageFault_Handler
+                0x08000210                CAN2_SCE_IRQHandler
+                0x08000210                DMA2_Stream2_IRQHandler
+                0x08000210                SPI1_IRQHandler
+                0x08000210                TIM6_DAC_IRQHandler
+                0x08000210                TIM1_BRK_TIM9_IRQHandler
+                0x08000210                DCMI_IRQHandler
+                0x08000210                CAN2_RX0_IRQHandler
+                0x08000210                DMA2_Stream3_IRQHandler
+                0x08000210                SAI2_IRQHandler
+                0x08000210                USART6_IRQHandler
+                0x08000210                USART3_IRQHandler
+                0x08000210                CAN1_RX1_IRQHandler
+                0x08000210                UART5_IRQHandler
+                0x08000210                DMA2_Stream0_IRQHandler
+                0x08000210                TIM4_IRQHandler
+                0x08000210                QUADSPI_IRQHandler
+                0x08000210                I2C1_EV_IRQHandler
+                0x08000210                DMA1_Stream6_IRQHandler
+                0x08000210                DMA1_Stream1_IRQHandler
+                0x08000210                UART4_IRQHandler
+                0x08000210                TIM3_IRQHandler
+                0x08000210                RCC_IRQHandler
+                0x08000210                TIM8_BRK_TIM12_IRQHandler
+                0x08000210                Default_Handler
+                0x08000210                CEC_IRQHandler
+                0x08000210                EXTI15_10_IRQHandler
+                0x08000210                ADC_IRQHandler
+                0x08000210                DMA1_Stream7_IRQHandler
+                0x08000210                TIM7_IRQHandler
+                0x08000210                CAN2_TX_IRQHandler
+                0x08000210                TIM5_IRQHandler
+                0x08000210                DMA2_Stream7_IRQHandler
+                0x08000210                I2C3_EV_IRQHandler
+                0x08000210                EXTI9_5_IRQHandler
+                0x08000210                RTC_WKUP_IRQHandler
+                0x08000210                SPDIF_RX_IRQHandler
+                0x08000210                SPI2_IRQHandler
+                0x08000210                OTG_HS_EP1_IN_IRQHandler
+                0x08000210                MemManage_Handler
+                0x08000210                DMA1_Stream0_IRQHandler
+                0x08000210                CAN1_TX_IRQHandler
+                0x08000210                SVC_Handler
+                0x08000210                FMPI2C1_ER_IRQHandler
+                0x08000210                EXTI4_IRQHandler
+                0x08000210                OTG_HS_EP1_OUT_IRQHandler
+                0x08000210                WWDG_IRQHandler
+                0x08000210                TIM2_IRQHandler
+                0x08000210                OTG_FS_WKUP_IRQHandler
+                0x08000210                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08000210                OTG_HS_IRQHandler
+                0x08000210                EXTI1_IRQHandler
+                0x08000210                USART2_IRQHandler
+                0x08000210                I2C2_ER_IRQHandler
+                0x08000210                DMA2_Stream1_IRQHandler
+                0x08000210                CAN1_SCE_IRQHandler
+                0x08000210                FLASH_IRQHandler
+                0x08000210                DMA2_Stream4_IRQHandler
+                0x08000210                BusFault_Handler
+                0x08000210                USART1_IRQHandler
+                0x08000210                OTG_FS_IRQHandler
+                0x08000210                SPI3_IRQHandler
+                0x08000210                DMA1_Stream4_IRQHandler
+                0x08000210                I2C1_ER_IRQHandler
+                0x08000210                FMC_IRQHandler
+                0x08000210                DMA2_Stream6_IRQHandler
+                0x08000210                SAI1_IRQHandler
+                0x08000210                DMA1_Stream3_IRQHandler
+ .text.SystemInit
+                0x08000212        0x2 CMakeFiles/app.elf.dir/src/startup.c.obj
+                0x08000212                SystemInit
+ .text.Reset_Handler
+                0x08000214       0x98 CMakeFiles/app.elf.dir/src/startup.c.obj
+                0x08000214                Reset_Handler
+ *(.rodata*)
+ *(.glue_7*)
+ .glue_7        0x080002ac        0x0 linker stubs
+ .glue_7t       0x080002ac        0x0 linker stubs
+                0x080002ac                        . = ALIGN (0x4)
+
+.vfp11_veneer   0x080002ac        0x0
+ .vfp11_veneer  0x080002ac        0x0 linker stubs
+
+.v4_bx          0x080002ac        0x0
+ .v4_bx         0x080002ac        0x0 linker stubs
+
+.iplt           0x080002ac        0x0
+ .iplt          0x080002ac        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.rel.dyn        0x080002ac        0x0
+ .rel.iplt      0x080002ac        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.preinit_array  0x080002ac        0x0
+                0x080002ac                        . = ALIGN (0x4)
+                0x080002ac                        __preinit_array_start = .
+ *(.preinit_array*)
+                0x080002ac                        __preinit_array_end = .
+
+.init_array     0x080002ac        0x0
+                0x080002ac                        . = ALIGN (0x4)
+                0x080002ac                        __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                0x080002ac                        __init_array_end = .
+
+.fini_array     0x080002ac        0x0
+                0x080002ac                        . = ALIGN (0x4)
+                0x080002ac                        __fini_array_start = .
+ *(.fini_array*)
+ *(SORT_BY_NAME(.fini_array.*))
+                0x080002ac                        __fini_array_end = .
+                0x080002ac                        _sidata = LOADADDR (.data)
+
+.data           0x20000000        0x0 load address 0x080002ac
+                0x20000000                        _sdata = .
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+
+.igot.plt       0x20000000        0x0 load address 0x080002ac
+ .igot.plt      0x20000000        0x0 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.bss            0x20000000        0x0 load address 0x080002ac
+                0x20000000                        _sbss = .
+ *(.bss*)
+ *(COMMON)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _ebss = .
+                [!provide]                        PROVIDE (end = _ebss)
+                [!provide]                        PROVIDE (_end = _ebss)
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.ARM.extab*)
+OUTPUT(app.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000      0x2cb
+ .debug_info    0x00000000       0xc0 CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_info    0x000000c0      0x20b CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_abbrev   0x00000000      0x19b
+ .debug_abbrev  0x00000000       0x8f CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_abbrev  0x0000008f      0x10c CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_aranges  0x00000000       0x50
+ .debug_aranges
+                0x00000000       0x20 CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_aranges
+                0x00000020       0x30 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_rnglists
+                0x00000000       0x33
+ .debug_rnglists
+                0x00000000       0x13 CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_rnglists
+                0x00000013       0x20 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_macro    0x00000000      0xe78
+ .debug_macro   0x00000000       0x4a CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_macro   0x0000004a      0xac6 CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_macro   0x00000b10      0x34e CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_macro   0x00000e5e       0x1a CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_line     0x00000000      0x2c9
+ .debug_line    0x00000000      0x10d CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_line    0x0000010d      0x1bc CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_str      0x00000000     0x3a1d
+ .debug_str     0x00000000     0x3a1d CMakeFiles/app.elf.dir/src/main.c.obj
+                               0x3a61 (size before relaxing)
+ .debug_str     0x00003a1d     0x39fb CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 CMakeFiles/app.elf.dir/src/main.c.obj
+                                 0x27 (size before relaxing)
+ .comment       0x00000026       0x27 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.ARM.attributes
+                0x00000000       0x34
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/app.elf.dir/src/main.c.obj
+ .ARM.attributes
+                0x00000034       0x34 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_frame    0x00000000       0x6c
+ .debug_frame   0x00000000       0x24 CMakeFiles/app.elf.dir/src/main.c.obj
+ .debug_frame   0x00000024       0x48 CMakeFiles/app.elf.dir/src/startup.c.obj
+
+.debug_loclists
+                0x00000000       0x97
+ .debug_loclists
+                0x00000000       0x97 CMakeFiles/app.elf.dir/src/startup.c.obj

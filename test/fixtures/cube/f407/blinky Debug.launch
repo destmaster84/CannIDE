@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.st.stm32cube.ide.mcu.debug.launch.launchConfigurationType">
+<stringAttribute key="com.st.stm32cube.ide.mcu.debug.launch.ocdInterface" value="SWD"/>
+<intAttribute key="com.st.stm32cube.ide.mcu.debug.launch.gdbServerPort" value="61234"/>
+<stringAttribute key="com.st.stm32cube.ide.mcu.debug.launch.svdPath" value="STM32F407.svd"/>
+<stringAttribute key="org.eclipse.cdt.launch.PROGRAM_NAME" value="Debug/blinky.elf"/>
+<stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="blinky"/>
+</launchConfiguration>
